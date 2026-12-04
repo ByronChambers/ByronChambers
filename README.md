@@ -35,6 +35,18 @@ Project Tools/Equipment/Software: Lenovo M920q mini with installed 2 port NIC ca
 Project Detailed Steps: I powered on the Lenovo PC and entered the BIOS to ensure it would seek the USB drive as the initial start up. I encountered an error with the start up because BEOS was detecting the wireless Lan and I needed to disable it in the Bios. ( done ) During the install I learned that routing outgoing traffic through my intergraded Ethernet port wont slow down my internet speed because I asked Gemini why don't we use the other port on the NIC card I installed and it was explained to me.  ( Project paused... AI lies 😂 I need an internet connection to complete the setup process. Good thing i have my starlink kit..) Resuming now that I have setup starlink and got it going. I confirmed the partition and it is finally downloading and installing PFsense. Installation complete/restarted and we are all good.<br>
 <br>
 Project Lesson Learned: I learned that my internet strength wont bottleneck from passing it through my integrated network card. I also was reminded to not trust Ai for the 50th time. 😂  
+<br>
+<br>
+<hr>
+#3
+Project Title: Moving my internet over to my PFsense router from my starlink router.
+Project Objective/Task/Goal: To have my PFsense router control my internet connection
+Project Tools/Equipment/Software: Lenovo M90q ( PFsense router )
+Project Detailed Steps: Put starlink router in bypass mode, Add DNS and DHCP settings to PFsense
+Project Lesson Learned: I learned where to find the settings im looking for. The PFsense router has a lot of settings and vast menu system so Gemini helped me find what I was looking for. On the other hand gemini wasnt very helpful because the starlink router I have can not be put into bypass mode. So I fought with that for a good 30 mins trying to get my starlink router to accept bypass mode when I switched the button in the app. After restarting the router a few times and not making any changes I asked Grok on the starlink app and thats where I found out that I just needed to remove the starlink router all together in order to do what I was wanting to do. After that everything else was smooth. 
+
+
+
 <!--
 **ByronChambers/ByronChambers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
