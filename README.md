@@ -38,7 +38,7 @@ Project Lesson Learned: I learned that my internet strength wont bottleneck from
 <br>
 <br>
 <hr>
-#3
+#3<br>
 Project Title: Moving my internet over to my PFsense router from my starlink router.<br>
 Project Objective/Task/Goal: To have my PFsense router control my internet connection<br>
 Project Tools/Equipment/Software: Lenovo M90q ( PFsense router ) <br>
