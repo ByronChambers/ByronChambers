@@ -38,11 +38,12 @@ Project Lesson Learned: I learned that my internet strength wont bottleneck from
 <br>
 <br>
 <hr>
-#3<br>
+#3
 Project Title: Moving my internet over to my PFsense router from my starlink router.<br>
 Project Objective/Task/Goal: To have my PFsense router control my internet connection<br>
 Project Tools/Equipment/Software: Lenovo M90q ( PFsense router ) <br>
 Project Detailed Steps: Put starlink router in bypass mode, Add DNS and DHCP settings to PFsense <br>
+<br>
 Project Lesson Learned: I learned where to find the settings im looking for. The PFsense router has a lot of settings and vast menu system so Gemini helped me find what I was looking for. On the other hand gemini wasnt very helpful because the starlink router I have can not be put into bypass mode. So I fought with that for a good 30 mins trying to get my starlink router to accept bypass mode when I switched the button in the app. After restarting the router a few times and not making any changes I asked Grok on the starlink app and thats where I found out that I just needed to remove the starlink router all together in order to do what I was wanting to do. After that everything else was smooth. 
 
 
