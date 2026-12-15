@@ -51,12 +51,22 @@ Project Lesson Learned: I learned where to find the settings im looking for. The
 #4
 Project Title: Setting up Static IPs for all of my devices.<br>
 Project Objective/Task/Goal: Everything has it's own static IP.<br>
-Project Tools/Equipment/Software: Pfsense router, Unifi Switch, Admin pc<br>
+Project Tools/Equipment/Software: Pfsense router, Unifi Switch, Network End Points<br>
 Project Detailed Steps: I have done this before years ago. It was pretty simple and straight forward through the DHPC Leases menu. I just matched the mac address to the device, then applied the static IP on the router. Once all of them were saved, I just went one by one changing the settings in the network setting of each device to match the static IP I set. For the switch and AP I had to go into the devices menu to change those settings to match the static IP for those devices.
 <br>
 Project Lesson Learned: I guess you can say it was a good refresher and I learned where to find the IP configurations in the menu systems of the PFsense router and the Unifi switch.
 <br>
-
+<br>
+<br>
+<hr>
+#5
+Project Title: Setting up VLANS for all my devices<br>
+Project Objective/Task/Goal: Setting up VLANS 10,20,30,40 and assigning devices to those VLANS.<br>
+Project Tools/Equipment/Software: Pfsense router, Unifi Switch, Network End Points<br>
+Project Detailed Steps: Create VLANS in the router, assign firewall rules, Assign VLANS in the switch, change network end point settings to match VLANS.
+<br>
+Project Lesson Learned: AI has the right steps. Just not in the right order. I spent a whole night frustrated because I locked myself out of my switch and my admin PC lost internet connection. So I learned through my own trial and error with using AI that there is an order to this operation. Always configure from top to bottom instead of bottom to top. Router, switch, End point. I lost contact with my switch and had to roll back my settings because the switch network app lived on the old settings and I should of changed those after the router and then brought my Admin pc online last. I learned a lot by doing this project even though Ai was involved it also caused a lot of trouble that made me think for myself and take the information it provided and use it to troubleshoot the mistakes it had me make.
+<br>
 <!--
 **ByronChambers/ByronChambers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
