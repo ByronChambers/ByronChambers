@@ -49,7 +49,7 @@ Project Lesson Learned: I learned where to find the settings im looking for. The
 <br>
 <hr>
 #4
-Project Title:Setting up Static IPs for all of my devices.<br>
+Project Title: Setting up Static IPs for all of my devices.<br>
 Project Objective/Task/Goal: Everything has it's own static IP.<br>
 Project Tools/Equipment/Software: Pfsense router, Unifi Switch, Admin pc<br>
 Project Detailed Steps: I have done this before years ago. It was pretty simple and straight forward through the DHPC Leases menu. I just matched the mac address to the device, then applied the static IP on the router. Once all of them were saved, I just went one by one changing the settings in the network setting of each device to match the static IP I set. For the switch and AP I had to go into the devices menu to change those settings to match the static IP for those devices.
