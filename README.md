@@ -49,10 +49,10 @@ Project Lesson Learned: I learned where to find the settings im looking for. The
 <br>
 <hr>
 #4
-Project Title:<br>Setting up Static IPs for all of my devices.
-Project Objective/Task/Goal:<br>Everything has it's own static IP.
-Project Tools/Equipment/Software:<br>Pfsense router, Unifi Switch, Admin pc
-Project Detailed Steps:<br>I have done this before years ago. It was pretty simple and straight forward through the DHPC Leases menu. I just matched the mac address to the device, then applied the static IP on the router. Once all of them were saved, I just went one by one changing the settings in the network setting of each device to match the static IP I set. For the switch and AP I had to go into the devices menu to change those settings to match the static IP for those devices.
+Project Title:Setting up Static IPs for all of my devices.<br>
+Project Objective/Task/Goal:Everything has it's own static IP.<br>
+Project Tools/Equipment/Software:Pfsense router, Unifi Switch, Admin pc<br>
+Project Detailed Steps:I have done this before years ago. It was pretty simple and straight forward through the DHPC Leases menu. I just matched the mac address to the device, then applied the static IP on the router. Once all of them were saved, I just went one by one changing the settings in the network setting of each device to match the static IP I set. For the switch and AP I had to go into the devices menu to change those settings to match the static IP for those devices.
 <br>
 Project Lesson Learned:I guess you can say it was a good refresher and I learned where to find the IP configurations in the menu systems of the PFsense router and the Unifi switch.
 <br>
